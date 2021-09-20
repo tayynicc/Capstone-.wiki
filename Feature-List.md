@@ -2,6 +2,7 @@
 - Users will be able to create new projects.
 - Projects can be edited and deleted by the owner.
 - User will be able to access external resources pertaining to the project if applicable. 
+- Users will be able to save projects to view them later. 
 
 ** Commenting on Projects ** 
 - Users will be able to comment on a project to share their experiences with others. 
