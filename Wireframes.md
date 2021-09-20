@@ -58,5 +58,5 @@ The header will persist across most pages if not all, it will contain a home but
 **Footer** 
 The footer will persist across most if not all of the page and will contain the developer's information and important links.
 
-https://capstone-renewme.s3.us-west-1.amazonaws.com/RNM-footer.png
+![wireframe footer](https://capstone-renewme.s3.us-west-1.amazonaws.com/RNM-footer.png)
 
