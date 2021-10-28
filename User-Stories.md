@@ -1,8 +1,6 @@
 # Projects
 
 ***
-
-
 ## As a logged-in user I want to be able to post new projects. 
 
 ### Acceptance Criteria
