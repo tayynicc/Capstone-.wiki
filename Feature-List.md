@@ -16,3 +16,6 @@
 ** Categories ** 
 - Users will be able to explore projects based on category.
 
+
+
+
